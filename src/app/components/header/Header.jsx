@@ -21,18 +21,26 @@ function MobileNav() {
     <div className="mobile-nav">
       <div className="mobile-nav__bar">
         <Link href="/" className="nav-logo">
-          <span>A</span>
+          <span className="nav-logo__symbol">A</span>
           <span>Apex Electrical</span>
         </Link>
 
-        <button
-          type="button"
-          aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
-          aria-expanded={isOpen}
-          aria-controls="mobile-nav-panel"
-          onClick={handleToggleMenu}
-          className={`menu-btn ${isOpen ? "btn-close" : "btn-open"}`}
-        ></button>
+        <div className="mobile-nav__actions">
+          <a href="tel:+441215550198" className="mobile-nav__phone">
+            0121 555 0198
+          </a>
+
+          <button
+            type="button"
+            aria-label={
+              isOpen ? "Close navigation menu" : "Open navigation menu"
+            }
+            aria-expanded={isOpen}
+            aria-controls="mobile-nav-panel"
+            onClick={handleToggleMenu}
+            className={`menu-btn ${isOpen ? "btn-close" : "btn-open"}`}
+          ></button>
+        </div>
       </div>
 
       <nav
