@@ -1,6 +1,8 @@
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 
+import Header from "./components/header/Header";
+
 const playFairDisplay = Playfair_Display({
   variable: "--font-playfair-display",
   subsets: ["latin"],
@@ -20,7 +22,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${playFairDisplay.variable} ${inter.variable}`}>
-      <body>{children}</body>
+      <body>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }
