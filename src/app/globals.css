@@ -51,3 +51,19 @@ h5,
 h6 {
   font-family: var(--font-playfair-display);
 }
+
+a {
+  text-decoration: none;
+}
+
+button {
+  display: block;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+ul {
+  list-style: none;
+}
